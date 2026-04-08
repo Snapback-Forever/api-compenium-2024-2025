@@ -1,0 +1,46 @@
+.url-body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: #222;
+  background-color: #fff;
+  text-align: center;
+  line-height: 1.4em;
+}
+
+.url-main {
+  padding: 0;
+  margin-top: 40px;
+}
+
+.url-h3 {
+  margin-top: 30px;
+}
+
+
+
+.url-user-stories li {
+  margin-bottom: 1em;
+}
+
+.url-a {
+  color: #2574a9;
+}
+
+.url-form {
+  margin: 10px auto;
+  padding: 20px;
+  max-width: 600px;
+}
+
+.url-label {
+  margin-right: 10px;
+}
+
+.url-input {
+  padding: 5px;
+}
+
+.url-input[type='text'] {
+  width: 220px;
+  text-align: center;
+}

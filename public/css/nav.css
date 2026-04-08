@@ -1,0 +1,28 @@
+.nav-header {
+    width: 100vw;
+    padding: 0.25em;
+    background-color: inherit;
+}
+
+.main-nav {
+    width: 100%;
+}
+
+.main-nav ul {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    list-style: none;
+    padding: 0.25em;
+    border-bottom: 1px solid rgb(214, 212, 212);
+}
+
+.main-nav ul li a {
+    color: rgb(98, 97, 97);
+    text-decoration: none;
+}
+
+.main-nav ul li a:hover {
+    color: lightskyblue;
+}

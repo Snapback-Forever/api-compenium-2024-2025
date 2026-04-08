@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+  <title>URL Shortener Microservice | freeCodeCamp.org</title>
+  <link rel="icon" type="image/png" href="https://cdn.freecodecamp.org/universal/favicons/favicon-16x16.png" />
+  <link href="/css/index.css" rel="stylesheet" type="text/css" />
+</head>
+
+<body class="url-body">
+  <header class="nav-header">
+    <nav class="main-nav">
+      <ul>
+        <li><a href="/">HOME</a></li>
+        <li><a href="/tracker">EXERCISE-TRACKER</a></li>
+        <li><a href="/header">HEADER-PARSER</a></li>
+        <li><a href="/meta">FILE-METADATA</a></li>
+        <li><a href="/time">TIMESTAMP</a></li>
+      </ul>
+    </nav>
+  </header>
+  <h1>URL Shortener Microservice</h1>
+  <main class="url-main">
+    <section>
+      <form class="url-form" action="/url/api/shorturl" method="POST">
+        <fieldset>
+          <legend>URL Shortener</legend>
+          <label class="url-label" for="url_input">URL:</label>
+          <input class="url-input" id="url_input" type="text" name="url" placeholder="https://www.freecodecamp.org/" />
+          <input class="url-input" type="submit" value="POST URL" />
+        </fieldset>
+      </form>
+    </section>
+  </main>
+  <footer class="url-footer">
+    <p>By <a class="url-a" href="https://www.freecodecamp.org/">freeCodeCamp</a></p>
+  </footer>
+
+  <script src="/js/axios.js"></script>
+  <script src="/js/urlscripts.js"></script>
+
+</body>
+
+</html>

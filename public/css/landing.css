@@ -1,0 +1,51 @@
+.landing-header {
+    width: 100vw;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav-section {
+    width: 100vw;
+    height: 40vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(225, 235, 235);
+    border: 1px solid rgb(229, 226, 226);
+}
+
+.landing-nav {
+    width: 80%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.landing-nav ul li {
+    padding: 0.25em;
+    list-style: none;
+}
+
+.landing-nav ul li a {
+    color:rgb(30, 30, 30);
+    text-decoration: none;   
+}
+
+.landing-nav ul li a:hover {
+    color:dodgerblue;
+}
+
+.image-section {
+    width: 100vw;
+    height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.landing-image {
+    height: 100%;
+}

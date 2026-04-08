@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+  <title>File Metadata</title>
+  <link rel="shortcut icon" href="https://cdn.freecodecamp.org/universal/favicons/favicon-32x32.png"
+    type="image/x-icon" />
+  <link href="https://fonts.googleapis.com/css?family=Roboto" rel="stylesheet" type="text/css">
+  <link href="/css/index.css" rel="stylesheet" type="text/css">
+</head>
+
+<body class="meta-body">
+  <header class="nav-header">
+    <nav class="main-nav">
+      <ul>
+        <li><a href="/">HOME</a></li>
+        <li><a href="/tracker">EXERCISE-TRACKER</a></li>
+        <li><a href="/header">HEADER-PARSER</a></li>
+        <li><a href="/time">TIMESTAMP</a></li>
+        <li><a href="/url">URL-SHORTENER</a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="meta-container">
+    <h2>API Project: File Metadata Microservice</h2>
+
+    <h3>Usage:</h3>
+    <p>
+      Please Upload a File ...
+    </p>
+    <div class="meta-view">
+      <h4 id="output"></h4>
+      <form enctype="multipart/form-data" method="POST" action="/meta/api/fileanalyse">
+        <input id="inputfield" class="meta-input" type="file" name="upfile">
+        <input id="button" class="meta-input" type="submit" value="Upload">
+      </form>
+    </div>
+  </div>
+  <div class="meta-footer">
+    <p>
+      by
+      <a class="meta-a" href="http://www.freecodecamp.com">freeCodeCamp</a>
+    </p>
+  </div>
+</body>
+
+</html>

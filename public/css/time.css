@@ -1,0 +1,46 @@
+/****** Main Styling ******/
+
+.body-of-time {
+	font-family: 'Roboto', sans-serif;
+	font-size: 16px;
+	color: #222;
+	background-color: #FaFaFa;
+	text-align: center;
+	line-height: 1.4em;
+}
+
+.time-container {
+	padding: 0;
+	margin-top: 40px;
+}
+
+.time-h3 {
+  margin-top: 30px;
+}
+
+.time-hr {
+	margin: 25px;
+}
+
+.time-footer {
+	margin-top: 40px;
+}
+
+.time-code {
+  font-family: monospace;
+  padding: 2px;
+  color: black;
+  background-color: #fff;
+}
+
+.time-ul {
+	list-style-type: none;
+}
+
+.time-li {
+  margin-bottom: 0.5em;
+}
+
+.time-a {
+	color: #2574A9;
+}

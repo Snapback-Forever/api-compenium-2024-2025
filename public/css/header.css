@@ -1,0 +1,32 @@
+.header-body {
+	font-family: 'Roboto', sans-serif;
+	font-size: 16px;
+	color: #222;
+	background-color: #FaFaFa;
+	text-align: center;
+	line-height: 1.4em;
+}
+
+.header-container {
+	padding: 0;
+	margin-top: 40px;
+}
+
+.header-h3 {
+  margin-top: 30px;
+}
+
+.header-footer {
+	margin-top: 40px;
+}
+
+.header-code {
+  font-family: monospace;
+  padding: 2px;
+  color: black;
+  background-color: #fff;
+}
+
+.header-a {
+	color: #2574A9;
+}
